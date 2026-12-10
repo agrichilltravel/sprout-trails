@@ -1,0 +1,70 @@
+/* Sprout Trails 4.0: five primary destinations, accessible subpages, responsive journal. */
+nav.bnav > button:not(.v40-primary) { display:none !important; }
+body nav.bnav { display:flex!important; grid-template-columns:none!important; width:100%!important; max-width:none!important; left:0!important; right:0!important; bottom:0!important; margin:0!important; transform:none!important; box-sizing:border-box; justify-content:stretch; padding-inline:0!important; }
+body nav.bnav > button.v40-primary { flex:1 1 20%; width:20%; min-width:0; max-width:none; }
+body nav.bnav button.v40-primary { padding-inline:clamp(2px,1vw,10px); font-size:clamp(.6rem,1.8vw,.78rem); line-height:1.15; text-align:center; white-space:normal; overflow-wrap:anywhere; }
+nav.bnav button.v40-primary .ni { font-size:1.2rem; }
+.v40-journey-tabs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; margin:0 0 13px; padding:5px; border:1px solid #ddd8c5; border-radius:16px; background:#fffaf0; }
+.v40-journey-tabs button { min-width:0; min-height:42px; padding:8px 5px; border:1px solid transparent; border-radius:12px; background:transparent; color:#52654b; font-size:.78rem; font-weight:700; line-height:1.2; }
+.v40-journey-tabs button.active { background:#315b43; color:#fff9e8; box-shadow:0 2px 5px #203b2c24; }
+.v40-explore-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin:0 0 12px; }
+.v40-explore-links button { min-height:72px; padding:12px 10px; border:1px solid #d3ddc3; border-radius:16px; background:#fffaf0; color:#315b43; font-weight:700; line-height:1.35; box-shadow:0 3px 0 #e2decf; }
+.v40-farm-missions { margin:18px 0 10px; padding:14px 12px; border:1px solid #dfd8c3; border-radius:20px; background:#fffaf0; box-shadow:0 4px 12px #244d3c08; }
+.v40-farm-missions-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0 2px 10px; }
+.v40-farm-missions-head h2 { margin:0; color:#244d3c; font-size:1.1rem; }
+.v40-mission-count { flex:none; padding:5px 9px; border-radius:99px; background:#e5edcf; color:#315b43; font-size:.72rem; font-weight:700; }
+.v40-farm-missions #v2-quest-content { width:100%; }
+#v40-farm-missions .v37-goals { background:#fff8e5!important; border:1px solid #c6aa6c!important; box-shadow:0 4px 0 #dbc9a4; color:#203e2c!important; padding:17px!important; border-radius:20px; }
+#v40-farm-missions .v37-goals h3,
+#v40-farm-missions .v37-goals b,
+#v40-farm-missions .v37-goals small,
+#v40-farm-missions .v37-goals p { color:#203e2c!important; text-shadow:none!important; }
+#v40-farm-missions .v37-goals .v2tile { background:#f2e9d0!important; border:1px solid #d6c398!important; margin-top:9px!important; padding:12px!important; border-radius:13px; }
+#v40-farm-missions .v37-goals .v2meter { background:#d3d4ba!important; }
+#v40-farm-missions .v37-goals .v2meter>div { background:#3d8054!important; }
+.v40-cloud-chip { display:inline-flex; align-items:center; justify-content:center; flex:none; width:34px; height:34px; padding:0; border:1px solid #d7d5c4; border-radius:50%; background:#fffdf4; color:#315b43; font-size:1rem; }
+.v40-language-toggle { display:inline-flex; align-items:center; justify-content:center; flex:none; min-width:36px; height:32px; padding:0 7px; border:1px solid #d7d5c4; border-radius:999px; background:#fffdf4; color:#315b43; font-size:.7rem; font-weight:800; }
+.v40-language-toggle:focus-visible { outline:2px solid #315b43; outline-offset:2px; }
+.v40-cloud-chip[data-status="synced"] { border-color:#7da96c; background:#e5f0d9; }
+.v40-cloud-chip[data-status="error"] { border-color:#d27a61; background:#fff0e8; }
+.v40-cloud-chip[data-status="syncing"] { animation:v40Pulse 1.2s ease-in-out infinite; }
+@keyframes v40Pulse { 50% { opacity:.55; } }
+.v40-auth-note { margin:8px 0 12px; padding:10px 12px; border:1px solid #ded7bf; border-radius:13px; background:#fff9e8; color:#4e624d; font-size:.78rem; line-height:1.5; }
+.v40-cloud-copy { font-size:.85rem; line-height:1.6; color:#425b4c; }
+.v40-cloud-copy ul { padding-left:20px; }
+
+/* Make My Journal use the full phone viewport while keeping comfortable gutters. */
+#pg-journal2 { width:100%; max-width:900px; box-sizing:border-box; margin-inline:auto; padding:12px clamp(10px,3.6vw,24px) calc(92px + env(safe-area-inset-bottom)); overflow-x:hidden; }
+#pg-journal2 > * { box-sizing:border-box; max-width:100%; }
+#pg-journal2 .v22albumhead,
+#pg-journal2 .v22album,
+#pg-journal2 .v23-banner,
+#pg-journal2 .v31-booth,
+#pg-journal2 .v32-shelf,
+#pg-journal2 .v32-notebook,
+#pg-journal2 #v2-journal-list,
+#pg-journal2 #v32-journal-shelf { width:100%; max-width:100%; margin-inline:auto; }
+#pg-journal2 .v22album { padding:clamp(12px,3.5vw,20px); }
+#pg-journal2 .v22albumhead { padding:clamp(16px,4vw,24px) !important; }
+#pg-journal2 input,
+#pg-journal2 select,
+#pg-journal2 textarea { max-width:100%; box-sizing:border-box; }
+#pg-journal2 .v22photos { grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr)); }
+#pg-journal2 .v22photo { min-width:0; }
+#pg-journal2 img { max-width:100%; }
+@media (max-width:420px) {
+  #pg-journal2 { padding-inline:10px; }
+  #pg-journal2 .v22albumhead h1 { font-size:clamp(1.4rem,7vw,1.9rem); }
+  #pg-journal2 .v22albumhead p { max-width:100%; }
+  .v40-journey-tabs { gap:4px; }
+  .v40-journey-tabs button { padding-inline:3px; font-size:.72rem; }
+}
+@media (min-width:700px) {
+  #pg-journal2 { padding-inline:24px; }
+  .v40-farm-missions { padding:18px; }
+}
+
+/* Goal text stays legible after the mission panel is moved into the Farm page or translated. */
+#v40-farm-missions .v37-goals,#pg-quest2 .v37-goals { background:#fff8e5!important; border:1px solid #c6aa6c!important; box-shadow:0 4px 0 #dbc9a4!important; color:#203e2c!important; }
+#v40-farm-missions .v37-goals h3,#v40-farm-missions .v37-goals b,#v40-farm-missions .v37-goals small,#v40-farm-missions .v37-goals p,#v40-farm-missions .v37-goals span,#v40-farm-missions .v37-goals .v2tile,#pg-quest2 .v37-goals h3,#pg-quest2 .v37-goals b,#pg-quest2 .v37-goals small,#pg-quest2 .v37-goals p { color:#203e2c!important; text-shadow:none!important; }
+#v40-farm-missions .v37-goals .v2tile,#pg-quest2 .v37-goals .v2tile { background:#f2e9d0!important; border:1px solid #d6c398!important; }
